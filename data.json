@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "equity": 50021.45,
   "cash": 50021.45,
   "eth_qty": 0.0,
@@ -16,17 +16,17 @@
   "daily_change": {
     "profit": 0.0,
     "return_pct": 0.0,
-    "baseline_date": "2026-11-26"
+    "baseline_date": "2026-11-27"
   },
   "period_7d": {
     "profit": 0.0,
     "return_pct": 0.0,
-    "baseline_date": "2026-11-20"
+    "baseline_date": "2026-11-21"
   },
   "period_30d": {
     "profit": 0.0,
     "return_pct": 0.0,
-    "baseline_date": "2026-10-28"
+    "baseline_date": "2026-10-29"
   },
   "recent_trades": [
     {
