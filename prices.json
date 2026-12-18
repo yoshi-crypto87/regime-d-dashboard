@@ -1,8 +1,8 @@
 {
-  "updated_at_jst": "2026-12-17T15:52:59+09:00",
-  "btc_jpy": 7332982.0,
-  "eth_jpy": 228330.0,
-  "btc_change_24h": 2.827,
-  "eth_change_24h": 2.566,
-  "change_baseline_date": "2026-12-16"
+  "updated_at_jst": "2026-12-18T15:15:41+09:00",
+  "btc_jpy": 7231724.0,
+  "eth_jpy": 230625.0,
+  "btc_change_24h": -1.381,
+  "eth_change_24h": 1.005,
+  "change_baseline_date": "2026-12-17"
 }
